@@ -1,6 +1,6 @@
 <div align="center">
 
-<a href="https://ratlabs.tech"><img src="https://raw.githubusercontent.com/labrat-0/RatVault_lite/main/.github/ratlabs-banner.svg?v=202611281514" alt="RatLabs · RatVault Lite" width="100%"></a>
+<a href="https://ratlabs.tech"><img src="https://raw.githubusercontent.com/labrat-0/RatVault_lite/main/.github/ratlabs-banner.svg?v=202611290837" alt="RatLabs · RatVault Lite" width="100%"></a>
 
 ![pwa](https://img.shields.io/badge/pwa-offline-24283b?style=for-the-badge&labelColor=1a1b26&color=24283b&logo=pwa&logoColor=7aa2f7)
 [![try it](https://img.shields.io/badge/try_it-live-24283b?style=for-the-badge&labelColor=1a1b26&color=24283b)](https://vault.ratlabs.tech)
@@ -124,7 +124,7 @@ MIT
 
 <div align="center">
 
-<a href="https://github.com/labrat-0"><img src="https://raw.githubusercontent.com/labrat-0/RatVault_lite/main/.github/ratlabs-footer.svg?v=202611281514" alt="Nowhere can you find a quieter retreat than in your own soul. Marcus Aurelius" width="100%"></a>
+<a href="https://github.com/labrat-0"><img src="https://raw.githubusercontent.com/labrat-0/RatVault_lite/main/.github/ratlabs-footer.svg?v=202611290837" alt="Nowhere can you find a quieter retreat than in your own soul. Marcus Aurelius" width="100%"></a>
 
 <sub>Built by <a href="https://github.com/labrat-0">Mick Donahue</a> at <a href="https://ratlabs.tech">RatLabs</a> · <a href="https://mickdonahue.io">write-ups</a></sub>
 
