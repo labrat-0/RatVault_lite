@@ -2,9 +2,7 @@
 
 <a href="https://github.com/labrat-0/RatVault_lite"><img src="https://raw.githubusercontent.com/labrat-0/RatVault_lite/main/.github/hero.svg?v=202612271" alt="RatVault Lite: Your notes, searchable, on your device." width="100%"></a>
 
-![pwa](https://img.shields.io/badge/pwa-offline-2f3744?style=for-the-badge&labelColor=0c0f14&color=2f3744&logo=pwa&logoColor=edf3fb)
-[![try it](https://img.shields.io/badge/try_it-live-2f3744?style=for-the-badge&labelColor=0c0f14&color=2f3744)](https://vault.ratlabs.tech)
-[![ratlabs](https://img.shields.io/badge/ratlabs-lab-2f3744?style=for-the-badge&labelColor=0c0f14&color=2f3744)](https://ratlabs.tech)
+<a href="https://ratlabs.tech"><img src="https://raw.githubusercontent.com/labrat-0/RatVault_lite/main/.github/badges.svg?v=1" alt="pwa: offline, try it: live, ratlabs: lab" width="411"></a>
 
 </div>
 
@@ -13,6 +11,7 @@
 <p align="center"><b>Browse, search and chat with your local markdown notes. Everything stays on your device.</b></p>
 
 <p align="center">
+<a href="https://vault.ratlabs.tech"><b>Open the live app</b></a> ·
 <a href="#why-ratvault-lite"><b>Why</b></a> ·
 <a href="#features"><b>Features</b></a> ·
 <a href="#install-as-pwa"><b>Install</b></a> ·
