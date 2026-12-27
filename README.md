@@ -1,8 +1,8 @@
 <div align="center">
 
-<a href="https://github.com/labrat-0/RatVault_lite"><img src="https://raw.githubusercontent.com/labrat-0/RatVault_lite/main/.github/hero.svg?v=202612271" alt="RatVault Lite: Your notes, searchable, on your device." width="100%"></a>
+<a href="https://github.com/labrat-0/RatVault_lite"><img src="https://cdn.jsdelivr.net/gh/labrat-0/RatVault_lite@3d52b6fc4a6034fc74ad42f12d94bd89676d864a/.github/hero.svg" alt="RatVault Lite: Your notes, searchable, on your device." width="100%"></a>
 
-<a href="https://ratlabs.tech"><img src="https://raw.githubusercontent.com/labrat-0/RatVault_lite/main/.github/badges.svg?v=1" alt="pwa: offline, try it: live, ratlabs: lab" width="411"></a>
+<a href="https://ratlabs.tech"><img src="https://cdn.jsdelivr.net/gh/labrat-0/RatVault_lite@3d52b6fc4a6034fc74ad42f12d94bd89676d864a/.github/badges.svg" alt="pwa: offline, try it: live, ratlabs: lab" width="411"></a>
 
 </div>
 
@@ -114,7 +114,7 @@ MIT
 
 <div align="center">
 
-<a href="https://github.com/labrat-0"><img src="https://raw.githubusercontent.com/labrat-0/RatVault_lite/main/.github/ratlabs-footer.svg?v=202612271" alt="Nowhere can you find a quieter retreat than in your own soul. Marcus Aurelius" width="100%"></a>
+<a href="https://github.com/labrat-0"><img src="https://cdn.jsdelivr.net/gh/labrat-0/RatVault_lite@3d52b6fc4a6034fc74ad42f12d94bd89676d864a/.github/ratlabs-footer.svg" alt="Nowhere can you find a quieter retreat than in your own soul. Marcus Aurelius" width="100%"></a>
 
 <sub>Built by <a href="https://github.com/labrat-0">Mick Donahue</a> at <a href="https://ratlabs.tech">RatLabs</a> · <a href="https://mickdonahue.io">write-ups</a></sub>
 
