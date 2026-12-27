@@ -1,33 +1,24 @@
 <div align="center">
 
-<a href="https://ratlabs.tech"><img src="https://raw.githubusercontent.com/labrat-0/RatVault_lite/main/.github/ratlabs-banner.svg?v=202611290858" alt="RatLabs · RatVault Lite" width="100%"></a>
+<a href="https://github.com/labrat-0/RatVault_lite"><img src="https://raw.githubusercontent.com/labrat-0/RatVault_lite/main/.github/hero.svg?v=202612271" alt="RatVault Lite: Your notes, searchable, on your device." width="100%"></a>
 
-![pwa](https://img.shields.io/badge/pwa-offline-24283b?style=for-the-badge&labelColor=1a1b26&color=24283b&logo=pwa&logoColor=7aa2f7)
-[![try it](https://img.shields.io/badge/try_it-live-24283b?style=for-the-badge&labelColor=1a1b26&color=24283b)](https://vault.ratlabs.tech)
-[![ratlabs](https://img.shields.io/badge/ratlabs-lab-24283b?style=for-the-badge&labelColor=1a1b26&color=24283b)](https://ratlabs.tech)
-
-</div>
-
-<div align="center">
-
-<img src="icons/logo-256.png" alt="RatVault Lite logo" width="128" height="128">
-
-# RatVault Lite
-
-**Your personal knowledge vault, browse, search, and chat with your local markdown notes.**
-
-No server. No cloud. No tracking. Everything stays on your device.
-
-[![PWA](https://img.shields.io/badge/PWA-installable-00ff88?style=flat-square&logo=pwa&logoColor=black)](https://vault.ratlabs.tech)
-[![License](https://img.shields.io/badge/license-MIT-00ff88?style=flat-square)](#license)
-[![No Build](https://img.shields.io/badge/build-none%20required-00ff88?style=flat-square)](#self-hosting--running-locally)
-[![Offline](https://img.shields.io/badge/offline-ready-00ff88?style=flat-square)](#features)
-[![Local First](https://img.shields.io/badge/data-100%25%20local-00ff88?style=flat-square)](#privacy)
-[![Vanilla JS](https://img.shields.io/badge/vanilla-JS-f7df1e?style=flat-square&logo=javascript&logoColor=black)](#)
-
-[**Live App →**](https://vault.ratlabs.tech) · [Install](#install-as-pwa) · [Privacy](#privacy)
+![pwa](https://img.shields.io/badge/pwa-offline-2f3744?style=for-the-badge&labelColor=0c0f14&color=2f3744&logo=pwa&logoColor=edf3fb)
+[![try it](https://img.shields.io/badge/try_it-live-2f3744?style=for-the-badge&labelColor=0c0f14&color=2f3744)](https://vault.ratlabs.tech)
+[![ratlabs](https://img.shields.io/badge/ratlabs-lab-2f3744?style=for-the-badge&labelColor=0c0f14&color=2f3744)](https://ratlabs.tech)
 
 </div>
+
+<h1 align="center">RatVault Lite</h1>
+
+<p align="center"><b>Browse, search and chat with your local markdown notes. Everything stays on your device.</b></p>
+
+<p align="center">
+<a href="#why-ratvault-lite"><b>Why</b></a> ·
+<a href="#features"><b>Features</b></a> ·
+<a href="#install-as-pwa"><b>Install</b></a> ·
+<a href="#self-hosting--running-locally"><b>Self-host</b></a> ·
+<a href="#privacy"><b>Privacy</b></a>
+</p>
 
 ---
 
@@ -53,13 +44,13 @@ A markdown notes app that runs entirely in your browser. It reads and writes **r
 
 | | |
 |---|---|
-| 📂 **Real files** | Reads/writes actual `.md` files via the File System Access API |
-| 🔍 **Full-text search** | Local keyword search, no API key needed |
-| 🤖 **AI chat** | Ask your notes questions (OpenRouter, OpenAI, Anthropic, or custom endpoint) |
-| 🔗 **URL capture** | Save links as markdown with auto-tagging |
-| 📴 **Offline** | Service worker caches the whole app, works with no connection |
-| 🧩 **PWA** | Installs to your home screen on Android & iOS |
-| 🦊 **Fallback mode** | IndexedDB storage for Firefox/Safari where disk access isn't available |
+| **Real files** | Reads/writes actual `.md` files via the File System Access API |
+| **Full-text search** | Local keyword search, no API key needed |
+| **AI chat** | Ask your notes questions (OpenRouter, OpenAI, Anthropic, or custom endpoint) |
+| **URL capture** | Save links as markdown with auto-tagging |
+| **Offline** | Service worker caches the whole app, works with no connection |
+| **PWA** | Installs to your home screen on Android & iOS |
+| **Fallback mode** | IndexedDB storage for Firefox/Safari where disk access isn't available |
 
 ## Install as PWA
 
@@ -124,7 +115,7 @@ MIT
 
 <div align="center">
 
-<a href="https://github.com/labrat-0"><img src="https://raw.githubusercontent.com/labrat-0/RatVault_lite/main/.github/ratlabs-footer.svg?v=202611290858" alt="Nowhere can you find a quieter retreat than in your own soul. Marcus Aurelius" width="100%"></a>
+<a href="https://github.com/labrat-0"><img src="https://raw.githubusercontent.com/labrat-0/RatVault_lite/main/.github/ratlabs-footer.svg?v=202612271" alt="Nowhere can you find a quieter retreat than in your own soul. Marcus Aurelius" width="100%"></a>
 
 <sub>Built by <a href="https://github.com/labrat-0">Mick Donahue</a> at <a href="https://ratlabs.tech">RatLabs</a> · <a href="https://mickdonahue.io">write-ups</a></sub>
 
